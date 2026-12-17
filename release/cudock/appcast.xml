@@ -3,13 +3,13 @@
     <channel>
         <title>CuDock</title>
         <item>
-            <title>1.2.1</title>
-            <pubDate>Tue, 29 Sep 2026 14:41:10 +0900</pubDate>
-            <link>https://github.com/shoon0224/Pages/tree/main/release/cudock-ver1.2.1</link>
-            <sparkle:version>1002001</sparkle:version>
-            <sparkle:shortVersionString>1.2.1</sparkle:shortVersionString>
+            <title>1.2.2</title>
+            <pubDate>Thu, 17 Dec 2026 17:20:05 +0900</pubDate>
+            <link>https://github.com/shoon0224/Pages/tree/main/release/cudock-ver1.2.2</link>
+            <sparkle:version>1002002</sparkle:version>
+            <sparkle:shortVersionString>1.2.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/shoon0224/Pages/main/release/cudock-ver1.2.1/CuDock_v1.2.1.dmg" length="2855562" type="application/octet-stream" sparkle:edSignature="dELEDJWgY28fcwbgvBXiifB0moITiFhVmyx4/UU8ymyO4Jvnvt0N39o3zhBDRAPOP3YqYK67K8PIkCITS2PhDg=="/>
+            <enclosure url="https://raw.githubusercontent.com/shoon0224/Pages/main/release/cudock-ver1.2.2/CuDock_v1.2.2.dmg" length="2860620" type="application/octet-stream" sparkle:edSignature="voBGCVtp6uEHt1kvVkQsekmQ63IeKmSx5uXc38mIyom8VacMNknhBzuXVe/lMuJrYuQOcPCRqqYof8Xlo4DMBQ=="/>
         </item>
     </channel>
 </rss>
