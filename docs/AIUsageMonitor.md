@@ -6,11 +6,15 @@ Claude · Cursor · Codex · Gemini AI 사용량과 일일 토큰 기록을 Mac 
 
 ## 다운로드
 
-| **최신 버전 (1.3.0)** | [AIUM.dmg](https://raw.githubusercontent.com/shoon0224/Pages/main/release/aiusagemonitor-ver1.3.0/AIUsageMonitor_v1.3.0.dmg) |
+| **최신 버전 (1.3.1)** | [AIUM.dmg](https://raw.githubusercontent.com/shoon0224/Pages/main/release/aiusagemonitor-ver1.3.1/AIUsageMonitor_v1.3.1.dmg) |
 
 ---
 
 ## 📋 업데이트 사항
+
+### 1.3.1
+
+- 토큰 기록 AI 선택·건너뛴 업데이트 내역 합쳐 보기 추가 및 Claude 그래프 색 조정
 
 ### 1.3.0
 
