@@ -6,11 +6,15 @@ Claude · Cursor · Codex · Gemini AI 사용량과 일일 토큰 기록을 Mac 
 
 ## 다운로드
 
-| **최신 버전 (1.3.1)** | [AIUM.dmg](https://raw.githubusercontent.com/shoon0224/Pages/main/release/aiusagemonitor-ver1.3.1/AIUsageMonitor_v1.3.1.dmg) |
+| **최신 버전 (1.3.2)** | [AIUM.dmg](https://raw.githubusercontent.com/shoon0224/Pages/main/release/aiusagemonitor-ver1.3.2/AIUsageMonitor_v1.3.2.dmg) |
 
 ---
 
 ## 📋 업데이트 사항
+
+### 1.3.2
+
+- AI 카드 테마 선택 추가 및 토큰 기록 화면 공간 개선
 
 ### 1.3.1
 

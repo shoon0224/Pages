@@ -3,13 +3,13 @@
     <channel>
         <title>AI Usage Monitor</title>
         <item>
-            <title>1.3.1</title>
-            <pubDate>Thu, 24 Dec 2026 10:43:28 +0900</pubDate>
-            <link>https://github.com/shoon0224/Pages/tree/main/release/aiusagemonitor-ver1.3.1</link>
-            <sparkle:version>1003001</sparkle:version>
-            <sparkle:shortVersionString>1.3.1</sparkle:shortVersionString>
+            <title>1.3.2</title>
+            <pubDate>Thu, 24 Dec 2026 11:21:50 +0900</pubDate>
+            <link>https://github.com/shoon0224/Pages/tree/main/release/aiusagemonitor-ver1.3.2</link>
+            <sparkle:version>1003002</sparkle:version>
+            <sparkle:shortVersionString>1.3.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://raw.githubusercontent.com/shoon0224/Pages/main/release/aiusagemonitor-ver1.3.1/AIUsageMonitor_v1.3.1.dmg" length="6351973" type="application/octet-stream" sparkle:edSignature="omWy1CiHS6pokpwwyy/O/AUg0nYbC+poVX3XLOB6T2zvOuqYPUhbisIAAUDJc1me3w+o/HhAFBxlUmMr1FCOBA=="/>
+            <enclosure url="https://raw.githubusercontent.com/shoon0224/Pages/main/release/aiusagemonitor-ver1.3.2/AIUsageMonitor_v1.3.2.dmg" length="6395809" type="application/octet-stream" sparkle:edSignature="ndyY4a8QnxEQ8t1Sfaj/AJ3Z+pSpIHiBWM44jGusl1GC2IPgMY7pATyW0Y8VHGOdWM/jBiyWoybobzoUEt+PAg=="/>
         </item>
     </channel>
 </rss>
