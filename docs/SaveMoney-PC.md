@@ -13,7 +13,7 @@
 | **Mac — Intel** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-Intel.dmg) · 105MB |
 | **Windows** | 준비 중 |
 
-- macOS 13 이상에서 쓸 수 있습니다. 어떤 Mac인지 모르면 화면 왼쪽 위  메뉴 › **이 Mac에 관하여**에서 「칩」이 Apple M으로 시작하는지 확인하세요.
+- macOS 13 이상에서 쓸 수 있습니다. 어떤 Mac인지 모르면 화면 왼쪽 위 Apple(사과 모양) 메뉴 › **이 Mac에 관하여**에서 「칩」이 Apple M으로 시작하는지 확인하세요.
 - 휴대폰 앱 **1.0.4 이상**이 필요합니다. 설정에 「PC 연결」이 보이지 않으면 휴대폰 앱을 먼저 업데이트해 주세요.
 
 ---
