@@ -11,19 +11,32 @@
 |---|---|
 | **Mac — Apple 칩 (M1 이후)** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-AppleSilicon.dmg) · 89MB |
 | **Mac — Intel** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-Intel.dmg) · 101MB |
-| **Windows** | 준비 중 |
+| **Windows (시험판)** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_windows.exe) · 104MB |
 
-- macOS 13 이상에서 쓸 수 있습니다. 어떤 Mac인지 모르면 화면 왼쪽 위 Apple(사과 모양) 메뉴 › **이 Mac에 관하여**에서 「칩」이 Apple M으로 시작하는지 확인하세요.
+- Mac은 macOS 13 이상, Windows는 Windows 10 이상(64비트)에서 쓸 수 있습니다.
+- Windows용은 **시험판**입니다. 열리지 않거나 이상한 점이 있으면 알려 주세요.
+- 어떤 Mac인지 모르면 화면 왼쪽 위 Apple(사과 모양) 메뉴 › **이 Mac에 관하여**에서 「칩」이 Apple M으로 시작하는지 확인하세요.
 - 휴대폰 앱 **1.0.4 이상**이 필요합니다. 설정에 「PC 연결」이 보이지 않으면 휴대폰 앱을 먼저 업데이트해 주세요.
 
 ---
 
 ## 설치와 연결
 
+### Mac
+
 1. 받은 `.dmg` 파일을 더블클릭하고, 열린 창에서 **아껴쓰자** 아이콘을 **Applications(응용 프로그램)** 폴더로 드래그합니다.
 2. 응용 프로그램에서 **아껴쓰자**를 엽니다. 처음 한 번 나오는 확인 창에서 **열기**를 누릅니다.
-3. 휴대폰과 Mac을 같은 Wi‑Fi에 연결합니다.
-4. 휴대폰 앱 **설정 › PC 연결**의 안내대로 PC 화면의 QR을 비춥니다.
+
+### Windows
+
+1. 받은 `.exe` 파일을 더블클릭합니다.
+2. 파란색 「Windows의 PC 보호」 창이 나오면 **추가 정보**를 누른 뒤 **실행**을 누릅니다. 아직 서명하지 않은 앱이라 나오는 안내입니다.
+3. 설치가 끝나면 아껴쓰자가 열립니다. 방화벽 허용을 물으면 **개인 네트워크**를 선택하고 **허용**을 누릅니다. 허용해야 휴대폰이 PC를 찾을 수 있습니다.
+
+### 휴대폰 연결
+
+1. 휴대폰과 PC를 같은 Wi‑Fi에 연결합니다.
+2. 휴대폰 앱 **설정 › PC 연결**의 안내대로 PC 화면의 QR을 비춥니다.
 
 ---
 
