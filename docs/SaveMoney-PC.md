@@ -9,8 +9,8 @@
 
 | | |
 |---|---|
-| **Mac — Apple 칩 (M1 이후)** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-AppleSilicon.dmg) · 93MB |
-| **Mac — Intel** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-Intel.dmg) · 105MB |
+| **Mac — Apple 칩 (M1 이후)** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-AppleSilicon.dmg) · 89MB |
+| **Mac — Intel** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.0/SaveMoney_v1.0.0_mac-Intel.dmg) · 101MB |
 | **Windows** | 준비 중 |
 
 - macOS 13 이상에서 쓸 수 있습니다. 어떤 Mac인지 모르면 화면 왼쪽 위 Apple(사과 모양) 메뉴 › **이 Mac에 관하여**에서 「칩」이 Apple M으로 시작하는지 확인하세요.
@@ -20,7 +20,7 @@
 
 ## 설치와 연결
 
-1. 받은 `.dmg` 파일을 열고 **SaveMoney** 아이콘을 **Applications(응용 프로그램)** 폴더로 드래그합니다.
+1. 받은 `.dmg` 파일을 더블클릭하고, 열린 창에서 **아껴쓰자** 아이콘을 **Applications(응용 프로그램)** 폴더로 드래그합니다.
 2. 응용 프로그램에서 **아껴쓰자**를 엽니다. 처음 한 번 나오는 확인 창에서 **열기**를 누릅니다.
 3. 휴대폰과 Mac을 같은 Wi‑Fi에 연결합니다.
 4. 휴대폰 앱 **설정 › PC 연결**의 안내대로 PC 화면의 QR을 비춥니다.
