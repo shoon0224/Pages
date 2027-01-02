@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>아껴쓰자</title>
+        <item>
+            <title>1.0.5</title>
+            <pubDate>Sat, 02 Jan 2027 23:17:48 +0900</pubDate>
+            <sparkle:version>8</sparkle:version>
+            <sparkle:shortVersionString>1.0.5</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-mac-ver1.0.5/SaveMoney_v1.0.5_mac-iCloud.dmg" length="4497074" type="application/octet-stream" sparkle:edSignature="R3Y0mCXmuSrmsOXb0mFGOGUyb3grUOfjfLlzyPusC1CJxZ0bL0UWHLhXGKoUaOtpdvUcEti6J4TRex7I3B1gCQ=="/>
+        </item>
+    </channel>
+</rss>

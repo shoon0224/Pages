@@ -1,0 +1,4 @@
+{
+  "manifest": "{\"version\":\"1.0.2\",\"files\":{\"mac-arm64\":{\"url\":\"https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_mac-AppleSilicon.dmg\",\"size\":90768341,\"sha512\":\"XAAK4pgCKD61tQ6NnPqCQOolulCtDAj+AS8PcHZe3VQVdUlKPtAg/Dxsc7fxa6yjudPAcT2vM+Rk6/KZ3r9Uew==\"},\"mac-x64\":{\"url\":\"https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_mac-Intel.dmg\",\"size\":102939379,\"sha512\":\"btrhOK8o3FwjQT0U7P0uOy5nGegDMIn7S+MTksxFT14jz8/RB/EXR8Ds6OylYVSeeQGutuzGldaUPtmEWH/WPA==\"},\"win-x64\":{\"url\":\"https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_windows.exe\",\"size\":103969170,\"sha512\":\"KHoodQqVJNaynNBLg4HlzlTBRQrF2w/8dOSnesUEB4eOtmn+VGF3dywDJgPSj7HNntIWv2j/hmxulPtVygod3A==\"}}}",
+  "signature": "UCPPtVliyURbw1+HmgDj3VyNF4UiE7WqeejI4XYDO+w69gm8mPzQ7l+xRPg0ynlqusIONBOBNXq58Wt/7WrPDQ=="
+}

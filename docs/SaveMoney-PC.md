@@ -9,8 +9,8 @@
 
 | | |
 |---|---|
-| **Mac** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-mac-ver1.0.4/SaveMoney_v1.0.4_mac-iCloud.dmg) · 3.7MB |
-| **Windows (시험판)** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.1/SaveMoney_v1.0.1_windows.exe) · 104MB |
+| **Mac** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-mac-ver1.0.5/SaveMoney_v1.0.5_mac-iCloud.dmg) · 4.5MB |
+| **Windows (시험판)** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_windows.exe) · 104MB |
 
 - **Mac:** iCloud로 자동으로 맞춰집니다. 아이폰과 Mac에서 같은 Apple 계정으로 iCloud에 로그인되어 있으면 됩니다. macOS 14 이상, Apple 칩·Intel 모두 됩니다.
 - **Windows:** 같은 Wi‑Fi에서 QR로 연결합니다. 아이폰 앱 **1.0.4 이상**이 필요합니다.
@@ -19,9 +19,9 @@
 
 | | |
 |---|---|
-| **Mac — Apple 칩 (M1 이후)** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.1/SaveMoney_v1.0.1_mac-AppleSilicon.dmg) · 89MB |
-| **Mac — Intel** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.1/SaveMoney_v1.0.1_mac-Intel.dmg) · 101MB |
-| **Windows (시험판)** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.1/SaveMoney_v1.0.1_windows.exe) · 104MB |
+| **Mac — Apple 칩 (M1 이후)** | [**바로 다운로드**](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_mac-AppleSilicon.dmg) · 91MB |
+| **Mac — Intel** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_mac-Intel.dmg) · 103MB |
+| **Windows (시험판)** | [바로 다운로드](https://raw.githubusercontent.com/shoon0224/Pages/main/release/savemoney-pc-ver1.0.2/SaveMoney_v1.0.2_windows.exe) · 104MB |
 
 - 같은 Wi‑Fi에서 QR로 연결합니다. 안드로이드 앱 **1.0.4 이상**이 필요합니다. 설정에 「PC 연결」이 보이지 않으면 앱을 먼저 업데이트해 주세요.
 - Mac은 macOS 13 이상, Windows는 Windows 10 이상(64비트)에서 쓸 수 있습니다.
